@@ -2,7 +2,7 @@
 * java
   * spring
 * [JQuery](Jquery)
-*Groovy
+* Groovy
   * Groovy on grails
 * Node.js
 * Gradle
